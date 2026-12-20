@@ -1,0 +1,25 @@
+{
+ "img_size": 128,
+ "batch": 8,
+ "epochs_run": 10,
+ "best_epoch": 10,
+ "lr": 0.001,
+ "dropout": 0.3,
+ "augment": true,
+ "class_weight": {
+  "0": 0.5992241731318906,
+  "1": 3.019547325102881
+ },
+ "threshold": 0.8964963555335999,
+ "seed": 42,
+ "train_val_test": [
+  2935,
+  629,
+  630
+ ],
+ "versions": {
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1",
+  "opencv": "4.11.0"
+ }
+}

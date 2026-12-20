@@ -1,0 +1,22 @@
+FILE NAME,class_name,label,mean,std,sharpness,any_flag,prob_tb,pred,error,error_type
+Tuberculosis-188,Tuberculosis,1,107.02902,61.5319,6.570172047649976,False,0.24271673,0,1,false_negative
+Tuberculosis-241,Tuberculosis,1,122.92241,52.563786,5.229211716912687,False,0.32161665,0,1,false_negative
+Tuberculosis-215,Tuberculosis,1,174.21538,30.883472,19.676521011147997,False,0.5194343,0,1,false_negative
+Tuberculosis-493,Tuberculosis,1,142.54283,65.92348,154.72999611124396,False,0.64362204,0,1,false_negative
+Tuberculosis-205,Tuberculosis,1,123.09991,54.098892,8.029903007889516,False,0.7026751,0,1,false_negative
+Tuberculosis-675,Tuberculosis,1,119.01732,42.11268,25.88257531815907,False,0.7250111,0,1,false_negative
+Tuberculosis-648,Tuberculosis,1,87.61596,56.832035,127.63272123690695,False,0.7314507,0,1,false_negative
+Tuberculosis-668,Tuberculosis,1,81.26402,56.82864,149.7013815339742,False,0.7457656,0,1,false_negative
+Tuberculosis-489,Tuberculosis,1,125.70108,58.732224,28.319400481399498,False,0.7569474,0,1,false_negative
+Tuberculosis-13,Tuberculosis,1,154.88457,39.646698,51.62255418799759,False,0.8719865,0,1,false_negative
+Normal-609,Normal,0,112.28203,71.7129,65.85818956977164,False,0.91966015,1,1,false_positive
+Normal-3246,Normal,0,111.26654,31.865648,44.43119410377403,False,0.9215554,1,1,false_positive
+Normal-2626,Normal,0,154.13518,70.73677,210.38114041741937,False,0.9321256,1,1,false_positive
+Normal-3383,Normal,0,161.39726,42.861656,74.44424681666715,False,0.9576136,1,1,false_positive
+Normal-3302,Normal,0,176.57668,43.76178,66.36985794029897,False,0.96614724,1,1,false_positive
+Normal-1800,Normal,0,91.45181,77.19499,443.78800556616625,False,0.96776885,1,1,false_positive
+Normal-1093,Normal,0,172.38095,54.031994,293.5433107752906,False,0.97048247,1,1,false_positive
+Normal-3332,Normal,0,165.33438,58.91096,192.80139719600265,False,0.97261673,1,1,false_positive
+Normal-398,Normal,0,162.3114,67.09175,134.4428971544694,False,0.97636056,1,1,false_positive
+Normal-1817,Normal,0,168.26839,48.54663,124.99096212860603,False,0.9797476,1,1,false_positive
+Normal-2215,Normal,0,115.75241,67.19373,57.11523627360293,False,0.98988295,1,1,false_positive

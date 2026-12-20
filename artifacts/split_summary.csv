@@ -1,0 +1,5 @@
+split,Normal,Tuberculosis,All,TB %
+test,526,104,630,16.5
+train,2449,486,2935,16.6
+val,525,104,629,16.5
+All,3500,694,4194,16.5
