@@ -5,7 +5,7 @@ numpy
 pandas
 scipy
 scikit-learn
-opencv-python
+opencv-python-headless
 matplotlib
 seaborn
 streamlit
