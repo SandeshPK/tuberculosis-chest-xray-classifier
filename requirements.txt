@@ -1,0 +1,14 @@
+tensorflow
+keras
+image-classifiers
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python
+matplotlib
+seaborn
+streamlit
+tqdm
+openpyxl
+ipywidgets
